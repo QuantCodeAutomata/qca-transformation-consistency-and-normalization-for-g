@@ -1,0 +1,97 @@
+{
+  "normalization_monotonicity": {
+    "normalization_error": 1.3597374335133954e-06,
+    "rho_one_mean": 0.9999986864829933,
+    "monotonicity_violation_rate": 0.0,
+    "monotonicity_avg_violation": 0.0,
+    "rho_X_mean": 1.1449718133185631,
+    "rho_Xp_mean": 2.460093325558119
+  },
+  "example30": {
+    "lambdas": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "star_shaped_violations": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "star_shaped_residuals": [
+      -0.041476775612663774,
+      -0.08307559518168506,
+      -0.10441748460560751,
+      -0.07431540568690442,
+      -0.03465786665581305,
+      0.0
+    ],
+    "star_shaped_max_violation": 0.0,
+    "mult_convexity_violations": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mult_convexity_residuals": [
+      -0.00012328148673801387,
+      -0.0002557351346363923,
+      -0.00033856057427983366,
+      -0.0002521314398631347,
+      -0.00012051372390287085,
+      0.0
+    ],
+    "mult_convexity_max_violation": 0.0,
+    "rho_base_0": 1.8092405149806157,
+    "rho_X2_0": 1.866690308211339
+  },
+  "example31": [
+    {
+      "gamma": 1.5,
+      "bsde_rho0": 1.1731377877210958,
+      "exact_rho0": 1.1823452901849218,
+      "rmse": 0.009207502463826065,
+      "mean_rmse_all_times": 0.011552796881605331,
+      "relative_error": 0.007787490287533509
+    },
+    {
+      "gamma": 2.0,
+      "bsde_rho0": 1.2012261291091755,
+      "exact_rho0": 1.2092495976572515,
+      "rmse": 0.008023468548076007,
+      "mean_rmse_all_times": 0.012734485656472932,
+      "relative_error": 0.006635080601738741
+    },
+    {
+      "gamma": 3.0,
+      "bsde_rho0": 1.2602229274831012,
+      "exact_rho0": 1.2649087687328917,
+      "rmse": 0.0046858412497905455,
+      "mean_rmse_all_times": 0.01592608217976263,
+      "relative_error": 0.003704489498072288
+    },
+    {
+      "gamma": 5.0,
+      "bsde_rho0": 1.4143484598227285,
+      "exact_rho0": 1.3840306459807514,
+      "rmse": 0.030317813841977074,
+      "mean_rmse_all_times": 0.030916026766575993,
+      "relative_error": 0.021905449803456677
+    }
+  ],
+  "time_consistency": {
+    "rho0_full_horizon": 1.1898061575733256,
+    "rho0_nested": 1.1898061575733256,
+    "time_consistency_error": 0.0,
+    "relative_tc_error": 0.0,
+    "t_split": 0.5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "positivity_A": {
+    "family": "A",
+    "family_label": "bounded (sigmoid)",
+    "violation_rate": 0.0,
+    "min_Y": 0.7939701589217837,
+    "Y0_mean": 1.1688111213837682,
+    "z_quadratic_variation": 0.00014325930916639075
+  },
+  "positivity_B": {
+    "family": "B",
+    "family_label": "unbounded (lognormal)",
+    "violation_rate": 0.0,
+    "min_Y": 0.8438915504743241,
+    "Y0_mean": 1.9265562202456872,
+    "z_quadratic_variation": 0.0033974721745933674
+  },
+  "comparison": {
+    "violation_rate": 0.0,
+    "avg_violation": 0.0,
+    "max_violation": 0.0,
+    "Y0_mean": 1.2632779821079487,
+    "Y0p_mean": 2.548605208348298,
+    "ordering_preserved_Y0": true
+  },
+  "uniqueness": {
+    "seed1_Y0_mean": 1.297799154360282,
+    "seed2_Y0_mean": 1.3011782412907438,
+    "Y0_diff": 0.003379086930461739,
+    "Y0_relative_diff": 0.002603705603527979,
+    "seeds_consistent": true
+  },
+  "stability": {
+    "n_values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "errors": [
+      1.2840112949385456,
+      0.6287570658854058,
+      0.4149042947119447,
+      0.3092237141935259,
+      0.24633202489896014,
+      0.20465154059108578,
+      0.175009926201005,
+      0.1528566656268069
+    ],
+    "errors_decreasing": true,
+    "Y0_base": 1.297799154360282,
+    "max_error": 1.2840112949385456,
+    "min_error": 0.1528566656268069
+  },
+  "regularity": {
+    "Z_quadratic_variation": {
+      "bounded_away": 0.007162965458319537,
+      "unbounded": 0.16987360872966836,
+      "unit_terminal": 1.8588918570362885e-12
+    },
+    "Z_tail_95": {
+      "bounded_away": 0.11100625929231425,
+      "unbounded": 0.5484227654524956,
+      "unit_terminal": 2.792905907883576e-06
+    }
+  }
+}

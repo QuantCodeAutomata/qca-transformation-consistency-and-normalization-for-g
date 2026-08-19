@@ -1,0 +1,70 @@
+{
+  "normalization": {
+    "normalization_error": 1.4052818345613265e-06,
+    "z_norm": 8.9862200974739e-07,
+    "rho_mean": 0.9999986414941645,
+    "rho_min": 0.9999971056236975,
+    "rho_max": 1.000004096821363,
+    "positivity_violation_rate": 0.0,
+    "M": 50,
+    "N": 2000
+  },
+  "geometric_transformation": {
+    "Y_rmse": 0.0,
+    "Z_rmse": 0.0,
+    "Y_max_diff": 0.0,
+    "Z_max_diff": 0.0,
+    "rho1_min": 0.34007828089321235,
+    "rho2_min": 0.34007828089321235,
+    "M": 50,
+    "N": 2000
+  },
+  "two_driver_reduction": {
+    "Y_rmse": 0.0,
+    "Z_rmse": 0.0,
+    "Y_max_diff": 0.0,
+    "Z_max_diff": 0.0,
+    "Y_direct_min": 0.34500402067617064,
+    "Y_reduced_min": 0.34500402067617064,
+    "M": 50,
+    "N": 2000
+  },
+  "refinement": {
+    "M": [
+      25,
+      50,
+      100,
+      200
+    ],
+    "N": [
+      3000,
+      3000,
+      3000,
+      3000
+    ],
+    "Y_rmse": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Z_rmse": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Y_max_diff": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Z_max_diff": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}
